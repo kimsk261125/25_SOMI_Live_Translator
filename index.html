@@ -32,11 +32,12 @@ select,textarea{color:#352a49;background:#fff8fc;border-color:#c9b0d3}button{col
 #movieLines li .movie-ko{color:#352a49}#movieLines li .movie-src{color:#655573}
 #movieLines li:first-child .movie-ko{color:#ff626d}#movieLines li:first-child .movie-ko[data-complete="true"]{color:#164bc5}
 #movieLines li .movie-ko[data-complete="false"]{color:#ff626d}
-#movie .movie-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:6px}#movie .movie-toolbar button{min-height:40px;padding:8px 12px}#guardHint,#movieStatus{font-size:13px;margin:5px 0}#movie .movie-caption-head{flex-wrap:wrap}#movie details{font-size:14px}</style></head><body><main class="wrap"><header><div class="logo" aria-hidden="true">🎙️<img src="25_SOMI_Translator_Icon.png" alt="" onerror="this.hidden=true"></div><div><h1>25. 소미의 실시간 통역</h1><small>v1.3.14 · 상근이 × 소미 💜</small></div></header><nav class="mode-tabs" aria-label="통역 모드"><button id="normalMode" aria-pressed="true">대화 번역</button><button id="movieMode" aria-pressed="false">🎬 영화 자막</button></nav><div id="talk"><img class="topimage" src="25_SOMI_Concept.png" alt="소미의 실시간 통역 앱 콘셉트 이미지" onerror="this.style.display='none'"><section class="card"><span class="tag">🌍 양방향 음성·텍스트 번역</span><div class="grid"><div><label for="from">말하는 언어</label><select id="from"></select></div><div><label for="to">번역할 언어</label><select id="to"></select></div></div><div class="buttons"><button id="swap">⇄ 언어 바꾸기</button><button id="listen" class="primary">🎤 음성 듣기 시작</button><button id="stop">■ 듣기 중지</button></div><p class="status" id="status" aria-live="polite">준비 완료 · 마이크 권한을 허용해 주세요.</p><label for="source">인식된 말 / 직접 입력</label><textarea id="source" placeholder="말하거나 번역할 문장을 입력하세요."></textarea><div class="buttons"><button id="translate" class="primary">🌐 번역하기</button><button id="clear">지우기</button></div></section><section class="card"><label>번역 결과</label><div class="result" id="result" aria-live="polite">번역 결과가 여기에 표시됩니다.</div><div class="buttons"><button id="speak">🔊 번역 읽어주기</button><button id="copy">📋 복사</button><button id="save">💾 대화 저장</button></div></section><section class="card"><div class="buttons"><strong>📚 기기에 저장한 대화</strong><button id="deleteHistory">기록 삭제</button></div><div id="history" class="muted">저장된 대화가 없습니다.</div></section><p class="muted">※ 실험용 v1.3.14: 브라우저 음성 인식 지원 여부에 따라 마이크 기능이 작동하지 않을 수 있습니다. 번역은 인터넷 연결과 공개 번역 서비스의 가용성에 의존하며 사용량 제한·오역이 있을 수 있습니다. 민감한 회사 정보나 개인정보는 입력하지 마세요. 대화 기록은 이 기기의 브라우저에만 저장됩니다.</p></div><section id="movie" hidden aria-labelledby="movieTitle"><div class="card movie-captions"><div class="movie-caption-head"><h3>실시간 한국어 자막</h3><button type="button" id="movieClear">자막 지우기</button><button type="button" id="movieRefresh">인식 새로고침</button></div><div class="movie-statebar" aria-label="실시간 자막 상태"><span id="movieMicSignal">마이크 · 대기</span><span id="movieTranslateSignal">번역 · 대기</span></div><label style="display:flex;gap:8px;align-items:center;font-weight:700"><input style="width:auto" type="checkbox" id="guard">듀오 · 영화 재생 우선</label>
+#movie .movie-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:6px}#movie .movie-toolbar button{min-height:40px;padding:8px 12px}#guardHint,#movieStatus{font-size:13px;margin:5px 0}#movie .movie-caption-head{flex-wrap:wrap}#movie details{font-size:14px}</style></head><body><main class="wrap"><header><div class="logo" aria-hidden="true">🎙️<img src="25_SOMI_Translator_Icon.png" alt="" onerror="this.hidden=true"></div><div><h1>25. 소미의 실시간 통역</h1><small>v1.3.15 · 상근이 × 소미 💜</small></div></header><nav class="mode-tabs" aria-label="통역 모드"><button id="normalMode" aria-pressed="true">대화 번역</button><button id="movieMode" aria-pressed="false">🎬 영화 자막</button></nav><div id="talk"><img class="topimage" src="25_SOMI_Concept.png" alt="소미의 실시간 통역 앱 콘셉트 이미지" onerror="this.style.display='none'"><section class="card"><span class="tag">🌍 양방향 음성·텍스트 번역</span><div class="grid"><div><label for="from">말하는 언어</label><select id="from"></select></div><div><label for="to">번역할 언어</label><select id="to"></select></div></div><div class="buttons"><button id="swap">⇄ 언어 바꾸기</button><button id="listen" class="primary">🎤 음성 듣기 시작</button><button id="stop">■ 듣기 중지</button></div><p class="status" id="status" aria-live="polite">준비 완료 · 마이크 권한을 허용해 주세요.</p><label for="source">인식된 말 / 직접 입력</label><textarea id="source" placeholder="말하거나 번역할 문장을 입력하세요."></textarea><div class="buttons"><button id="translate" class="primary">🌐 번역하기</button><button id="clear">지우기</button></div></section><section class="card"><label>번역 결과</label><div class="result" id="result" aria-live="polite">번역 결과가 여기에 표시됩니다.</div><div class="buttons"><button id="speak">🔊 번역 읽어주기</button><button id="copy">📋 복사</button><button id="save">💾 대화 저장</button></div></section><section class="card"><div class="buttons"><strong>📚 기기에 저장한 대화</strong><button id="deleteHistory">기록 삭제</button></div><div id="history" class="muted">저장된 대화가 없습니다.</div></section><p class="muted">※ 실험용 v1.3.15: 브라우저 음성 인식 지원 여부에 따라 마이크 기능이 작동하지 않을 수 있습니다. 번역은 인터넷 연결과 공개 번역 서비스의 가용성에 의존하며 사용량 제한·오역이 있을 수 있습니다. 민감한 회사 정보나 개인정보는 입력하지 마세요. 대화 기록은 이 기기의 브라우저에만 저장됩니다.</p></div><section id="movie" hidden aria-labelledby="movieTitle"><div class="card movie-captions"><div class="movie-caption-head"><h3>실시간 한국어 자막</h3><button type="button" id="movieClear">자막 지우기</button><button type="button" id="movieRefresh">인식 새로고침</button></div><div class="movie-statebar" aria-label="실시간 자막 상태"><span id="movieMicSignal">마이크 · 대기</span><span id="movieTranslateSignal">번역 · 대기</span></div><label style="display:flex;gap:8px;align-items:center;font-weight:700"><input style="width:auto" type="checkbox" id="guard">듀오 · 영화 재생 우선</label>
 <p id="guardHint" class="muted"></p>
 <div id="duoBox" hidden style="margin:6px 0"><button type="button" id="duoListen" class="primary">🎤 듀오 듣기 · 끊기면 1회 복구</button>
+<button type="button" id="duoReconnect">마이크 다시 연결</button>
 <button type="button" id="armDuo">재생 중 진단 준비</button>
-<p class="muted">듀오 듣기는 음량 진단을 끄고 시작합니다. 마이크가 실제로 끊길 때만 한 번 재연결해요. 그래도 안 되면 영상을 잠깐 멈추고 다시 눌러 주세요.</p>
+<p class="muted">듀오 듣기는 음량 진단을 끄고 시작합니다. 마이크가 끊기거나 멈춘 채로 보이면 ‘마이크 다시 연결’을 누르세요. 앱을 닫지 않아도 이미 받은 자막은 남아요.</p>
 <div id="duoInfo" role="status" style="font-size:14px;margin:5px 0;overflow-wrap:anywhere"></div>
 <meter id="duoBar" hidden min="0" max="100" value="0" style="width:100%;height:16px" aria-label="진단용 마이크 입력"></meter>
 <div id="duoLog" style="font-size:12px;white-space:pre-line;color:#544066"></div></div>
@@ -104,7 +105,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
   guard.checked=/iPhone|iPod|iPad|Android/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
   try{const pref=localStorage.getItem('somi.movie.guard');if(pref!==null)guard.checked=pref==='1';}catch{}
   const arm=E('armDuo'),info=E('duoInfo'),bar=E('duoBar'),log=E('duoLog');
-  const duoListen=E('duoListen');
+  const duoListen=E('duoListen'),duoReconnect=E('duoReconnect');
   let duoRequested=false,duoActive=false,duoAttempted=false;
   let joint=false, ready=false, messages=[], lastSignal='',resultTime=0;
   function note(message){
@@ -114,7 +115,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
   }
   function updateJoint(){
     E('duoBox').hidden=!guard.checked;
-    duoListen.disabled=active;arm.disabled=active;arm.textContent=joint?'진단 취소':'재생 중 진단 준비';
+    duoListen.disabled=active;duoReconnect.disabled=probeActive||joint;arm.disabled=active;arm.textContent=joint?'진단 취소':'재생 중 진단 준비';
     bar.hidden=!joint;
     if(!joint)info.textContent=active?'진단하려면 먼저 중지를 누르세요.':'선택 기능 · 영화 재생 전 준비하세요. 동시 측정이 재생에 영향을 줄 수 있어요.';
   }
@@ -378,7 +379,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
   function resumeMovie(current,reason='idle'){
     if(!active||probeActive||rec!==current)return;
     if(guard.checked&&duoActive&&!duoAttempted&&!document.hidden&&!controls.panel.hidden&&
-      ['audio-ended','audio-capture','aborted','timeout','start'].includes(reason)){
+      ['audio-ended','audio-capture','aborted','interrupted','timeout','start'].includes(reason)){
       duoAttempted=true;rec=null;audioOpen=false;
       clearTimeout(boot);boot=null;
       stopMeter();
@@ -394,7 +395,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
     if(guard.checked){
       resumeOnVisible=false;
       note('인식 종료 · '+reason);if(reason==='ended')rec=null;
-      stopMic(duoActive?'재연결할 수 없거나 인식이 끝났어요. 영상을 잠깐 멈추고 듀오 듣기를 다시 눌러 주세요.':'인식 종료 · 재생 보호를 위해 자동 재연결을 멈췄어요. 듣기 시작 후 영화를 재생하세요.','종료 · 듣기 시작 필요');
+      stopMic(duoActive?'인식이 멈췄어요. 기존 자막은 남겨둡니다. ‘마이크 다시 연결’을 눌러 보세요.':'인식 종료 · 재생 보호를 위해 자동 재연결을 멈췄어요. 듣기 시작 후 영화를 재생하세요.','종료 · 듣기 시작 필요');
       return;
     }
     rec=null;clearTimeout(boot);boot=null;controls.interim.hidden=true;
@@ -450,6 +451,8 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
       switch(event.error){
         case 'no-speech':sampleMic('대사 대기 · 연결 확인');status('대사가 감지되지 않았습니다. 음성 엔진 종료를 기다립니다.');clearTimeout(boot);boot=setTimeout(()=>{if(rec===current)resumeMovie(current,'idle');},3500);break;
         case 'not-allowed':case 'service-not-allowed':stopMic('마이크 또는 음성 인식 권한을 확인한 뒤 다시 시작하세요.','권한 확인');break;
+        case 'interrupted':if(duoActive){resumeMovie(current,event.error);break;}
+          stopMic('음성 인식이 중단됐습니다. 오류: '+event.error+' · 연결 상태를 확인한 뒤 듣기를 다시 시작하세요.');break;
         case 'audio-capture':case 'network':case 'aborted':resumeMovie(current,event.error);break;
         case 'language-not-supported':stopMic('이 브라우저에서 선택한 원어의 음성 인식을 지원하지 않습니다.');break;
         default:stopMic('음성 인식이 중단됐습니다. 오류: '+event.error+' · 연결 상태를 확인한 뒤 듣기를 다시 시작하세요.');
@@ -537,6 +540,16 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
     stopMeter();
     duoRequested=true;
     try{controls.start.click();}finally{duoRequested=false;}
+  };
+  duoReconnect.onclick=()=>{
+    if(!guard.checked||probeActive||joint||controls.panel.hidden||document.hidden)return;
+    const previousFinal=lastFinal;
+    resumeOnVisible=false;
+    // Explicit tap: cancel the old recognition and pending timer, then start a fresh
+    // engine synchronously from the same tap. Do not reset caption rows or their queue.
+    stopMic();
+    duoListen.click();
+    if(active&&previousFinal&&previousFinal.lang===controls.lang.value)lastFinal=previousFinal;
   };
   controls.start.onclick=()=>{
     if(active)return;
