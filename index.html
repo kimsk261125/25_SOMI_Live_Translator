@@ -32,7 +32,7 @@ select,textarea{color:#352a49;background:#fff8fc;border-color:#c9b0d3}button{col
 #movieLines li .movie-ko{color:#352a49}#movieLines li .movie-src{color:#655573}
 #movieLines li:first-child .movie-ko{color:#ff626d}#movieLines li:first-child .movie-ko[data-complete="true"]{color:#164bc5}
 #movieLines li .movie-ko[data-complete="false"]{color:#ff626d}
-#movie .movie-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:6px}#movie .movie-toolbar button{min-height:40px;padding:8px 12px}#guardHint,#movieStatus{font-size:13px;margin:5px 0}#movie .movie-caption-head{flex-wrap:wrap}#movie details{font-size:14px}</style></head><body><main class="wrap"><header><div class="logo" aria-hidden="true">🎙️<img src="25_SOMI_Translator_Icon.png" alt="" onerror="this.hidden=true"></div><div><h1>25. 소미의 실시간 통역</h1><small>v1.3.26 · 상근이 × 소미 💜</small></div></header><nav class="mode-tabs" aria-label="통역 모드"><button id="normalMode" aria-pressed="true">대화 번역</button><button id="movieMode" aria-pressed="false">🎬 영화 자막</button></nav><div id="talk"><img class="topimage" src="25_SOMI_Concept.png" alt="소미의 실시간 통역 앱 콘셉트 이미지" onerror="this.style.display='none'"><section class="card"><span class="tag">🌍 양방향 음성·텍스트 번역</span><div class="grid"><div><label for="from">말하는 언어</label><select id="from"></select></div><div><label for="to">번역할 언어</label><select id="to"></select></div></div><div class="buttons"><button id="swap">⇄ 언어 바꾸기</button><button id="listen" class="primary">🎤 음성 듣기 시작</button><button id="stop">■ 듣기 중지</button></div><p class="status" id="status" aria-live="polite">준비 완료 · 마이크 권한을 허용해 주세요.</p><label for="source">인식된 말 / 직접 입력</label><textarea id="source" placeholder="말하거나 번역할 문장을 입력하세요."></textarea><div class="buttons"><button id="translate" class="primary">🌐 번역하기</button><button id="clear">지우기</button></div></section><section class="card"><label>번역 결과</label><div class="result" id="result" aria-live="polite">번역 결과가 여기에 표시됩니다.</div><div class="buttons"><button id="speak">🔊 번역 읽어주기</button><button id="copy">📋 복사</button><button id="save">💾 대화 저장</button></div></section><section class="card"><div class="buttons"><strong>📚 기기에 저장한 대화</strong><button id="deleteHistory">기록 삭제</button></div><div id="history" class="muted">저장된 대화가 없습니다.</div></section><p class="muted">※ 실험용 v1.3.26: 브라우저 음성 인식 지원 여부에 따라 마이크 기능이 작동하지 않을 수 있습니다. 번역은 인터넷 연결과 공개 번역 서비스의 가용성에 의존하며 사용량 제한·오역이 있을 수 있습니다. 민감한 회사 정보나 개인정보는 입력하지 마세요. 대화 기록은 이 기기의 브라우저에만 저장됩니다.</p></div><section id="movie" hidden aria-labelledby="movieTitle"><div class="card movie-captions"><div class="movie-caption-head"><h3>실시간 한국어 자막</h3><button type="button" id="movieClear">자막 지우기</button><button type="button" id="movieRefresh">인식 새로고침</button></div><details><summary>인식 엔진 진단</summary><pre id="engineLog" style="white-space:pre-wrap;font-size:12px"></pre></details><div class="movie-statebar" aria-label="실시간 자막 상태"><span id="movieMicSignal">마이크 · 대기</span><span id="movieTranslateSignal">번역 · 대기</span></div><label style="display:flex;gap:8px;align-items:center;font-weight:700"><input style="width:auto" type="checkbox" id="guard">듀오 · 영화 재생 우선</label>
+#movie .movie-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:6px}#movie .movie-toolbar button{min-height:40px;padding:8px 12px}#guardHint,#movieStatus{font-size:13px;margin:5px 0}#movie .movie-caption-head{flex-wrap:wrap}#movie details{font-size:14px}#movieLines li{padding:7px 0!important;margin:0!important;min-height:0!important}#movieLines li .movie-ko,#movieLines li .movie-src{line-height:1.25!important}#movieInterim{white-space:pre-line;font-size:clamp(15px,2.7vw,21px);margin:5px 0!important}#movieLines li .movie-ko[data-complete="true"]{color:#164bc5}#movieLines li .movie-src{margin-top:2px!important}</style></head><body><main class="wrap"><header><div class="logo" aria-hidden="true">🎙️<img src="25_SOMI_Translator_Icon.png" alt="" onerror="this.hidden=true"></div><div><h1>25. 소미의 실시간 통역</h1><small>v1.3.27 · 상근이 × 소미 💜</small></div></header><nav class="mode-tabs" aria-label="통역 모드"><button id="normalMode" aria-pressed="true">대화 번역</button><button id="movieMode" aria-pressed="false">🎬 영화 자막</button></nav><div id="talk"><img class="topimage" src="25_SOMI_Concept.png" alt="소미의 실시간 통역 앱 콘셉트 이미지" onerror="this.style.display='none'"><section class="card"><span class="tag">🌍 양방향 음성·텍스트 번역</span><div class="grid"><div><label for="from">말하는 언어</label><select id="from"></select></div><div><label for="to">번역할 언어</label><select id="to"></select></div></div><div class="buttons"><button id="swap">⇄ 언어 바꾸기</button><button id="listen" class="primary">🎤 음성 듣기 시작</button><button id="stop">■ 듣기 중지</button></div><p class="status" id="status" aria-live="polite">준비 완료 · 마이크 권한을 허용해 주세요.</p><label for="source">인식된 말 / 직접 입력</label><textarea id="source" placeholder="말하거나 번역할 문장을 입력하세요."></textarea><div class="buttons"><button id="translate" class="primary">🌐 번역하기</button><button id="clear">지우기</button></div></section><section class="card"><label>번역 결과</label><div class="result" id="result" aria-live="polite">번역 결과가 여기에 표시됩니다.</div><div class="buttons"><button id="speak">🔊 번역 읽어주기</button><button id="copy">📋 복사</button><button id="save">💾 대화 저장</button></div></section><section class="card"><div class="buttons"><strong>📚 기기에 저장한 대화</strong><button id="deleteHistory">기록 삭제</button></div><div id="history" class="muted">저장된 대화가 없습니다.</div></section><p class="muted">※ 실험용 v1.3.27: 브라우저 음성 인식 지원 여부에 따라 마이크 기능이 작동하지 않을 수 있습니다. 번역은 인터넷 연결과 공개 번역 서비스의 가용성에 의존하며 사용량 제한·오역이 있을 수 있습니다. 민감한 회사 정보나 개인정보는 입력하지 마세요. 대화 기록은 이 기기의 브라우저에만 저장됩니다.</p></div><section id="movie" hidden aria-labelledby="movieTitle"><div class="card movie-captions"><div class="movie-caption-head"><h3>실시간 한국어 자막</h3><button type="button" id="movieClear">자막 지우기</button><button type="button" id="movieRefresh">인식 새로고침</button></div><details><summary>인식 엔진 진단</summary><pre id="engineLog" style="white-space:pre-wrap;font-size:12px"></pre></details><div class="movie-statebar" aria-label="실시간 자막 상태"><span id="movieMicSignal">마이크 · 대기</span><span id="movieTranslateSignal">번역 · 대기</span></div><label style="display:flex;gap:8px;align-items:center;font-weight:700"><input style="width:auto" type="checkbox" id="guard">듀오 · 영화 재생 우선</label>
 <p id="guardHint" class="muted"></p>
 <div id="duoBox" hidden style="margin:6px 0"><button type="button" id="duoListen" class="primary">🎤 듀오 듣기</button>
 <button type="button" id="duoReconnect">마이크 다시 연결</button>
@@ -262,6 +262,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
   function flushPending(){
     const p=pending;dropPending();
     if(!p){translationStatus();return;}
+    if(!provisional)controls.interim.hidden=true;
     batchCount++;note("번역 전달 · "+p.text.length+"자");
     if(p.weak){
       add(p.text,p.lang);
@@ -298,7 +299,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
   }
   function retain(text,lang,weak,since=Date.now()){
     clearTimeout(settle);pending={text,lang,weak,since};
-    const delay=Math.max(0,Math.min(weak?2100:1700,4800-(Date.now()-since)));
+    const delay=Math.max(0,Math.min(weak?2900: endOfSentence(text)?350:2400,6000-(Date.now()-since)));
     settle=setTimeout(flushPending,delay);translationStatus();
   }
   function acceptFinal(raw,lang){
@@ -311,7 +312,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
     }
     if(pending){
       const p=pending;
-      if(!endOfSentence(p.text)&&p.text.length+text.length<=260&&Date.now()-p.since<4700){
+      if(!endOfSentence(p.text)&&p.text.length+text.length<=260&&Date.now()-p.since<5900){
         const merged=dedupKey(text).startsWith(dedupKey(p.text))?text:dedupKey(p.text).endsWith(dedupKey(text))?p.text:combine(p.text,text,lang);dropPending();
         if(endOfSentence(text)&&!weak){retain(merged,lang,false,p.since);return;}
         retain(merged,lang,p.weak&&weak,p.since);return;
@@ -364,7 +365,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
           }
           value=fragments.join(' ').normalize('NFC').trim();
           if(/(?:[가-힣]\s*Comment\b|\bComment\s*[가-힣]|MYMEMORY WARNING)/i.test(value))throw Error('invalid-korean');
-          if(!/[가-힣]/.test(value)&&/[\p{L}]/u.test(value)&&value.toLowerCase()!==task.text.toLowerCase())throw Error('invalid-korean');
+          if(!/[가-힣]/.test(value)&&/[\p{L}]/u.test(value))throw Error('invalid-korean');
           if(token===epoch){cache.set(key,value);if(cache.size>80)cache.delete(cache.keys().next().value);}
         }
         if(token===epoch){const pinned=atTop();task.translated.textContent=value;task.translated.dataset.complete='true';if(task.attempt)note('번역 자동 재시도 성공');translateIssue='';follow(pinned);}
@@ -384,6 +385,20 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
       }finally{clearTimeout(cutoff);jobs.delete(abort);translationStatus();void drain();}
       })();
     }
+  }
+  let previewTimer=null, previewAbort=null, previewSeq=0;
+  function schedulePreview(text,lang){
+    clearTimeout(previewTimer); if(previewAbort)previewAbort.abort(); const seq=++previewSeq;
+    if(!text||usageBlocked||text.length<(lang==='ja'?8:18))return;
+    previewTimer=setTimeout(async()=>{
+      if(!active||seq!==previewSeq||controls.interim.hidden)return;
+      const abort=new AbortController();previewAbort=abort;
+      const timeout=setTimeout(()=>abort.abort(),4500);
+      try{const u=new URL('https://api.mymemory.translated.net/get');u.searchParams.set('q',parts(text)[0]);u.searchParams.set('langpair',lang+'|ko');
+        const r=await fetch(u,{signal:abort.signal,referrerPolicy:'no-referrer'});const d=await r.json();const v=d.responseData?.translatedText;
+        if(seq===previewSeq&&active&&!controls.interim.hidden&&Number(d.responseStatus)===200&&typeof v==='string'&&/[가-힣]/.test(v)&&!(/MYMEMORY WARNING/i.test(v))){controls.interim.textContent='임시 번역: '+v+'\n원문: '+text;}
+      }catch(e){}finally{clearTimeout(timeout);}
+    },1800);
   }
   function saveProvisional(show){
     const part=provisional;provisional=null;
@@ -459,7 +474,7 @@ const languages=[['ko','한국어','ko-KR'],['en','영어','en-US'],['ja','일�
       const temporary=interim.join(lang==='ja'?'':' ').trim().slice(0,320);
       if(!temporary&&provisional){/* retain until engine ends or final arrives */}
       if(temporary&&(!provisional||temporary!==provisional.text))provisional={text:temporary,lang,changedAt:Date.now()};
-      controls.interim.textContent=temporary?'인식 중: '+temporary:'';controls.interim.hidden=!temporary;
+      controls.interim.textContent=temporary?'인식 중: '+temporary:pending?'문장 연결 중: '+pending.text:'';controls.interim.hidden=!temporary&&!pending; schedulePreview(temporary,lang);
       // Keep the active session alive after final results; restart only on end or detected fault.
     };
     current.onerror=event=>{
